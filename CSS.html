@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS List Properties Example</title>
+  <style>
+   
+    ul {
+      list-style-type: square;                
+ list-style-position: inside;         
+   list-style-image: url("https://cdn-icons-png.flaticon.com/16/1828/1828817.png");      
+ background-color: #f9f9f9;
+      padding: 15px;
+      width: 250px;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+    }
+
+    
+    ol {
+      list-style: upper-roman outside; 
+      background-color: #e0ffe0;
+      padding: 15px;
+      width: 250px;
+      border: 2px solid #6c6;
+      border-radius: 8px;
+    }
+
+    li {
+      margin: 5px 0;
+      font-size: 16px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Unordered List (Using list-style-type, position & image)</h2>
+  <ul>
+<li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+  </ul>
+
+  <h2>Ordered List (Using list-style shorthand)</h2>
+  <ol>
+    <li>Step One</li>
+    <li>Step Two</li>
+    <li>Step Three</li>
+  </ol>
+
+</body>
+</html>
